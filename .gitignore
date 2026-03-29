@@ -1,0 +1,18 @@
+# Working directories
+clips/
+my_session/
+.cache/
+
+# Output videos
+*.mp4
+*.mkv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Claude
+.claude/
